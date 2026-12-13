@@ -3,7 +3,7 @@
 
 package:
   name: r-fingerprint
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: fingerprint_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 5e0fdf491b1806e8da76351bf32fe795040db039453762a756a1cc14ccf38914
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win32]
   rpaths:
     - lib/R/lib/
